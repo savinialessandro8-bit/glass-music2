@@ -1,0 +1,14 @@
+:root{color-scheme:dark;--ice:#7fd4ff;--glass:rgba(150,190,220,.08);--edge:rgba(160,220,255,.22);font-family:Sora,system-ui,sans-serif;color:#eaf6ff;background:#05070a}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(60vmax 40vmax at 90% 0,#0d3b5c,transparent),radial-gradient(50vmax 50vmax at 0 100%,#1b222b,transparent),#05070a fixed}
+.app{max-width:860px;margin:auto;padding:12px 12px 230px}h1{font-weight:300;font-size:2.6rem}h2{font-weight:500}
+nav{display:flex;gap:4px;overflow:auto;position:sticky;top:env(safe-area-inset-top);z-index:2}
+nav,footer,li,.grid button,p[role]{background:var(--glass);backdrop-filter:blur(22px);border:1px solid var(--edge);border-radius:18px;padding:8px}
+button,input,textarea,select{font:inherit;color:inherit;background:var(--glass);border:1px solid var(--edge);border-radius:999px;padding:8px 14px;max-width:100%}
+textarea{width:100%;border-radius:18px}option{background:#10161d}button{cursor:pointer;transition:.2s}button:hover,[aria-current=true],[aria-pressed=true]{border-color:var(--ice);box-shadow:0 0 14px #7fd4ff44}button:disabled{opacity:.4}:focus-visible{outline:2px solid var(--ice)}
+ul{list-style:none;padding:0}li{display:flex;align-items:center;gap:10px;margin:8px 0}li img{width:48px;height:48px;border-radius:10px}.name{flex:1;min-width:0;text-align:left}button.name{background:none;border:0}small{display:block;opacity:.65;font-weight:300}
+.ok small{color:var(--ice)}.none{opacity:.5}form{display:flex;gap:8px;margin-top:16px}form input{flex:1;min-width:0}label{display:block;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}.grid button{border-radius:18px}.grid img,.hero{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}.hero{max-width:240px}
+footer{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));max-width:860px;margin:auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.disc{width:64px;height:64px;border-radius:50%;border:2px solid var(--edge);animation:s 12s linear infinite paused}.spin{animation-play-state:running}@keyframes s{to{rotate:1turn}}
+.ctl{display:flex;flex-wrap:wrap;gap:4px}.seek{display:flex;gap:8px;align-items:center;width:100%;font-size:.75rem}.seek input{flex:1;padding:0;min-width:0;accent-color:var(--ice)}.seek input:last-child{max-width:80px}
+@media(prefers-reduced-motion:reduce){.disc{animation:none}}
